@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diet-anything"
+version = "0.1.0"
+description = "Delete dead code one piece at a time in a sandbox, running your tests after each deletion."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "diet-anything contributors" }
+]
+keywords = [
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "codex",
+  "cursor",
+  "antigravity",
+  "dead-code",
+  "refactoring",
+  "code-quality",
+  "vibe-coding",
+  "anti-slop",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+diet-anything = "diet_anything.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
